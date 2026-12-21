@@ -1,0 +1,767 @@
+[
+  {
+    "market": "ALEMANIA",
+    "city": "MANNHEIM",
+    "chain": "BERSHKA",
+    "spaceCode": "6782",
+    "address": "P7 16",
+    "type": "Calle",
+    "status": "Abierto",
+    "area": 1264.0,
+    "projectType": "Reforma",
+    "start": "2027-02-08",
+    "opening": "2027-03-25",
+    "coordinates": [
+      49.4875,
+      8.466
+    ]
+  },
+  {
+    "market": "ALEMANIA",
+    "city": "KÖLN",
+    "chain": "BERSHKA",
+    "spaceCode": "17640",
+    "address": "Schildergasse 98-102",
+    "type": "Calle",
+    "status": "Firmado 24/11/2026",
+    "area": 1654.88,
+    "projectType": "Apertura",
+    "start": "2027-04-01",
+    "opening": "2027-07-01",
+    "coordinates": [
+      50.9375,
+      6.9603
+    ]
+  },
+  {
+    "market": "ALEMANIA",
+    "city": "AUGSBURG",
+    "chain": "BERSHKA",
+    "spaceCode": "17267",
+    "address": "CITY GALERIE",
+    "type": "Centro Comercial",
+    "status": "Firmado 03/07/2026",
+    "area": 1130.0,
+    "projectType": "Apertura",
+    "start": "2027-05-18",
+    "opening": "2027-08-05",
+    "coordinates": [
+      48.3705,
+      10.8978
+    ]
+  },
+  {
+    "market": "ALEMANIA",
+    "city": "HAMBURG",
+    "chain": "BERSHKA",
+    "spaceCode": "17633",
+    "address": "ALSTERTAL EINKAUFS-ZENTRUM",
+    "type": "Centro Comercial",
+    "status": "Aprobado",
+    "area": 1375.95,
+    "projectType": "Apertura",
+    "start": "2028-01-18",
+    "opening": "2027-11-11",
+    "coordinates": [
+      53.5511,
+      9.9937
+    ]
+  },
+  {
+    "market": "ALEMANIA",
+    "city": "HAMBURG",
+    "chain": "BERSHKA",
+    "spaceCode": "17335",
+    "address": "Mönckebergstrasse 9",
+    "type": "Calle",
+    "status": "Firmado 24/11/2026",
+    "area": 1584.0,
+    "projectType": "Apertura",
+    "start": "2027-11-23",
+    "opening": null,
+    "coordinates": [
+      53.5511,
+      9.9937
+    ]
+  },
+  {
+    "market": "ALEMANIA",
+    "city": "HANNOVER",
+    "chain": "BERSHKA",
+    "spaceCode": "17329",
+    "address": "Grosse Packhofstrasse 31-33",
+    "type": "Calle",
+    "status": "Aprobado",
+    "area": 1696.0,
+    "projectType": "Apertura",
+    "start": "2028-11-14",
+    "opening": "2029-02-22",
+    "coordinates": [
+      52.3759,
+      9.732
+    ]
+  },
+  {
+    "market": "ALEMANIA",
+    "city": "DÜSSELDORF",
+    "chain": "LEFTIES",
+    "spaceCode": "17343",
+    "address": "Schadowstrasse 56-58",
+    "type": "Calle",
+    "status": "Firmado 18/03/2026",
+    "area": 5223.15,
+    "projectType": "Apertura",
+    "start": "2026-12-08",
+    "opening": "2027-05-06",
+    "coordinates": [
+      51.2277,
+      6.7735
+    ]
+  },
+  {
+    "market": "ALEMANIA",
+    "city": "ESSEN",
+    "chain": "LEFTIES",
+    "spaceCode": "17560",
+    "address": "Limbecker Platz Essen",
+    "type": "Centro Comercial",
+    "status": "Aprobado",
+    "area": 2112.0,
+    "projectType": "Apertura",
+    "start": "2027-07-13",
+    "opening": "2027-11-04",
+    "coordinates": [
+      51.4556,
+      7.0116
+    ]
+  },
+  {
+    "market": "ALEMANIA",
+    "city": "HANNOVER",
+    "chain": "LEFTIES",
+    "spaceCode": "17561",
+    "address": "Seilwinderstrasse 8",
+    "type": "Calle",
+    "status": "Firmado 30/07/2026",
+    "area": 4637.0,
+    "projectType": "Apertura",
+    "start": "2027-10-12",
+    "opening": null,
+    "coordinates": [
+      52.3759,
+      9.732
+    ]
+  },
+  {
+    "market": "ALEMANIA",
+    "city": "BERLIN",
+    "chain": "LEFTIES",
+    "spaceCode": "",
+    "address": "Joachimsthaler Strasse 5-6",
+    "type": "Calle",
+    "status": "Negociación",
+    "area": 10815.0,
+    "projectType": "Apertura",
+    "start": "2027-11-09",
+    "opening": null,
+    "coordinates": [
+      52.52,
+      13.405
+    ]
+  },
+  {
+    "market": "ALEMANIA",
+    "city": "BIELEFELD",
+    "chain": "LEFTIES",
+    "spaceCode": "17463",
+    "address": "LOOM (Abierto)",
+    "type": "Centro Comercial",
+    "status": "Aprobado",
+    "area": 3659.24,
+    "projectType": "Apertura",
+    "start": "2028-02-08",
+    "opening": "2028-05-05",
+    "coordinates": [
+      52.0302,
+      8.5325
+    ]
+  },
+  {
+    "market": "ALEMANIA",
+    "city": "BRAUNSCHWEIG",
+    "chain": "LEFTIES",
+    "spaceCode": "",
+    "address": "Schloss-Arkaden Braunschweig",
+    "type": "Centro Comercial",
+    "status": "Negociación",
+    "area": 2775.1,
+    "projectType": "Apertura",
+    "start": "2028-02-14",
+    "opening": "2028-05-11",
+    "coordinates": [
+      52.2689,
+      10.5268
+    ]
+  },
+  {
+    "market": "ALEMANIA",
+    "city": "STUTTGART",
+    "chain": "LEFTIES",
+    "spaceCode": "",
+    "address": "Königstrasse 12",
+    "type": "Calle",
+    "status": "Negociación",
+    "area": 4846.0,
+    "projectType": "Apertura",
+    "start": "2028-05-16",
+    "opening": "2028-09-07",
+    "coordinates": [
+      48.7758,
+      9.1829
+    ]
+  },
+  {
+    "market": "ALEMANIA",
+    "city": "DORTMUND",
+    "chain": "LEFTIES",
+    "spaceCode": "",
+    "address": "Westenhellweg 70-84",
+    "type": "Calle",
+    "status": "Aprobado",
+    "area": 5637.0,
+    "projectType": "Apertura",
+    "start": "2028-02-01",
+    "opening": null,
+    "coordinates": [
+      51.5136,
+      7.4653
+    ]
+  },
+  {
+    "market": "ALEMANIA",
+    "city": "FRANKFURT",
+    "chain": "MASSIMO DUTTI",
+    "spaceCode": "4480",
+    "address": "GOETHESTRAßE 3",
+    "type": "Calle",
+    "status": "Abierto",
+    "area": 845.0,
+    "projectType": "Reforma",
+    "start": "2027-01-13",
+    "opening": "2027-04-29",
+    "coordinates": [
+      50.1109,
+      8.6821
+    ]
+  },
+  {
+    "market": "ALEMANIA",
+    "city": "DÜSSELDORF",
+    "chain": "MASSIMO DUTTI",
+    "spaceCode": "4619",
+    "address": "KÖNIGSALLEE 70",
+    "type": "Calle",
+    "status": "Abierto",
+    "area": 1200.0,
+    "projectType": "Reforma",
+    "start": "2028-01-10",
+    "opening": null,
+    "coordinates": [
+      51.2277,
+      6.7735
+    ]
+  },
+  {
+    "market": "ALEMANIA",
+    "city": "BERLIN",
+    "chain": "MASSIMO DUTTI",
+    "spaceCode": "17400",
+    "address": "Tauentzienstrasse 19",
+    "type": "Calle",
+    "status": "Aprobado",
+    "area": 1389.4,
+    "projectType": "Apertura",
+    "start": "2028-11-07",
+    "opening": "2029-02-22",
+    "coordinates": [
+      52.52,
+      13.405
+    ]
+  },
+  {
+    "market": "ALEMANIA",
+    "city": "MÜNCHEN",
+    "chain": "OYSHO",
+    "spaceCode": "17678",
+    "address": "Kaufingerstrasse 10",
+    "type": "Calle",
+    "status": "Firmado 04/12/2026",
+    "area": 1603.0,
+    "projectType": "Apertura",
+    "start": "2027-02-09",
+    "opening": "2027-05-06",
+    "coordinates": [
+      48.1351,
+      11.582
+    ]
+  },
+  {
+    "market": "ALEMANIA",
+    "city": "HAMBURG",
+    "chain": "OYSHO",
+    "spaceCode": "17747",
+    "address": "Poststrasse 6",
+    "type": "Calle",
+    "status": "Aprobado",
+    "area": 1040.0,
+    "projectType": "Apertura",
+    "start": "2027-03-09",
+    "opening": "2027-06-03",
+    "coordinates": [
+      53.5511,
+      9.9937
+    ]
+  },
+  {
+    "market": "ALEMANIA",
+    "city": "BERLIN",
+    "chain": "OYSHO",
+    "spaceCode": "17472",
+    "address": "Kurfürstendamm 19-24",
+    "type": "Calle",
+    "status": "Firmado 04/11/2026",
+    "area": 1529.0,
+    "projectType": "Apertura",
+    "start": "2027-05-12",
+    "opening": "2027-08-05",
+    "coordinates": [
+      52.52,
+      13.405
+    ]
+  },
+  {
+    "market": "ALEMANIA",
+    "city": "SULZBACH",
+    "chain": "PULL&BEAR",
+    "spaceCode": "17244",
+    "address": "MAIN-TAUNUS ZENTRUM (Abierto)",
+    "type": "Centro Comercial",
+    "status": "Firmado 20/01/2026",
+    "area": 868.0,
+    "projectType": "Apertura",
+    "start": "2027-02-23",
+    "opening": "2027-05-13",
+    "coordinates": [
+      50.136,
+      8.527
+    ]
+  },
+  {
+    "market": "ALEMANIA",
+    "city": "BERLIN",
+    "chain": "PULL&BEAR",
+    "spaceCode": "14684",
+    "address": "ALEXA (Abierto)",
+    "type": "Centro Comercial",
+    "status": "Abierto",
+    "area": 758.82,
+    "projectType": "Reforma",
+    "start": "2027-05-03",
+    "opening": "2027-05-16",
+    "coordinates": [
+      52.52,
+      13.405
+    ]
+  },
+  {
+    "market": "ALEMANIA",
+    "city": "BIELEFELD",
+    "chain": "PULL&BEAR",
+    "spaceCode": "11979",
+    "address": "LOOM (Abierto)",
+    "type": "Centro Comercial",
+    "status": "Aprobado",
+    "area": 169.0,
+    "projectType": "Ampliación",
+    "start": "2027-02-17",
+    "opening": "2027-06-03",
+    "coordinates": [
+      52.0302,
+      8.5325
+    ]
+  },
+  {
+    "market": "ALEMANIA",
+    "city": "AUGSBURG",
+    "chain": "PULL&BEAR",
+    "spaceCode": "17274",
+    "address": "CITY GALERIE",
+    "type": "Centro Comercial",
+    "status": "Firmado 03/07/2026",
+    "area": 1235.0,
+    "projectType": "Apertura",
+    "start": "2027-05-18",
+    "opening": "2027-08-12",
+    "coordinates": [
+      48.3705,
+      10.8978
+    ]
+  },
+  {
+    "market": "ALEMANIA",
+    "city": "HAMBURG",
+    "chain": "PULL&BEAR",
+    "spaceCode": "17643",
+    "address": "ALSTERTAL EINKAUFS-ZENTRUM",
+    "type": "Centro Comercial",
+    "status": "Aprobado",
+    "area": 799.66,
+    "projectType": "Apertura",
+    "start": "2028-01-18",
+    "opening": "2027-11-11",
+    "coordinates": [
+      53.5511,
+      9.9937
+    ]
+  },
+  {
+    "market": "ALEMANIA",
+    "city": "BERLIN",
+    "chain": "PULL&BEAR",
+    "spaceCode": "6542",
+    "address": "Tauentzienstrasse 13",
+    "type": "Calle",
+    "status": "Abierto",
+    "area": 1580.0,
+    "projectType": "Reforma",
+    "start": "2027-02-01",
+    "opening": null,
+    "coordinates": [
+      52.52,
+      13.405
+    ]
+  },
+  {
+    "market": "ALEMANIA",
+    "city": "FRANKFURT",
+    "chain": "PULL&BEAR",
+    "spaceCode": "6543",
+    "address": "SKYLINE PLAZA (Abierto)",
+    "type": "Centro Comercial",
+    "status": "Abierto",
+    "area": 574.27,
+    "projectType": "Reforma",
+    "start": "2027-02-01",
+    "opening": null,
+    "coordinates": [
+      50.1109,
+      8.6821
+    ]
+  },
+  {
+    "market": "ALEMANIA",
+    "city": "MANNHEIM",
+    "chain": "PULL&BEAR",
+    "spaceCode": "",
+    "address": "P6 20-21",
+    "type": "Calle",
+    "status": "Negociación",
+    "area": 911.47,
+    "projectType": "Apertura",
+    "start": "2028-01-10",
+    "opening": "2028-04-20",
+    "coordinates": [
+      49.4875,
+      8.466
+    ]
+  },
+  {
+    "market": "ALEMANIA",
+    "city": "KARLSRUHE",
+    "chain": "PULL&BEAR",
+    "spaceCode": "",
+    "address": "ETTLINGER TOR",
+    "type": "Centro Comercial",
+    "status": "Negociación",
+    "area": 939.97,
+    "projectType": "Apertura",
+    "start": "2028-05-15",
+    "opening": "2028-08-10",
+    "coordinates": [
+      49.0069,
+      8.4037
+    ]
+  },
+  {
+    "market": "ALEMANIA",
+    "city": "FRANKFURT",
+    "chain": "PULL&BEAR",
+    "spaceCode": "17688",
+    "address": "ZEIL 72-82",
+    "type": "Calle",
+    "status": "Aprobado",
+    "area": 1883.0,
+    "projectType": "Apertura",
+    "start": "2028-06-01",
+    "opening": null,
+    "coordinates": [
+      50.1109,
+      8.6821
+    ]
+  },
+  {
+    "market": "ALEMANIA",
+    "city": "BIELEFELD",
+    "chain": "STRADIVARIUS",
+    "spaceCode": "16709",
+    "address": "LOOM (Abierto)",
+    "type": "Centro Comercial",
+    "status": "Firmado 25/09/2026",
+    "area": 699.25,
+    "projectType": "Apertura",
+    "start": "2027-02-02",
+    "opening": "2027-04-22",
+    "coordinates": [
+      52.0302,
+      8.5325
+    ]
+  },
+  {
+    "market": "ALEMANIA",
+    "city": "MÜNSTER",
+    "chain": "STRADIVARIUS",
+    "spaceCode": "17352",
+    "address": "Ludgeristraße 76-78",
+    "type": "Calle",
+    "status": "Firmado 07/04/2026",
+    "area": 995.0,
+    "projectType": "Apertura",
+    "start": "2027-03-02",
+    "opening": "2027-05-20",
+    "coordinates": [
+      51.9607,
+      7.6261
+    ]
+  },
+  {
+    "market": "ALEMANIA",
+    "city": "REGENSBURG",
+    "chain": "STRADIVARIUS",
+    "spaceCode": "17353",
+    "address": "Regensburg Arkaden",
+    "type": "Centro Comercial",
+    "status": "Aprobado",
+    "area": 896.0,
+    "projectType": "Apertura",
+    "start": "2027-03-02",
+    "opening": "2027-05-27",
+    "coordinates": [
+      49.0134,
+      12.1016
+    ]
+  },
+  {
+    "market": "ALEMANIA",
+    "city": "AUGSBURG",
+    "chain": "STRADIVARIUS",
+    "spaceCode": "17292",
+    "address": "CITY GALERIE",
+    "type": "Centro Comercial",
+    "status": "Firmado 03/07/2026",
+    "area": 950.0,
+    "projectType": "Apertura",
+    "start": "2027-05-18",
+    "opening": "2027-08-12",
+    "coordinates": [
+      48.3705,
+      10.8978
+    ]
+  },
+  {
+    "market": "ALEMANIA",
+    "city": "HAMBURG",
+    "chain": "STRADIVARIUS",
+    "spaceCode": "17704",
+    "address": "ALSTERTAL EINKAUFS-ZENTRUM",
+    "type": "Centro Comercial",
+    "status": "Aprobado",
+    "area": 793.59,
+    "projectType": "Apertura",
+    "start": "2028-01-18",
+    "opening": "2027-11-11",
+    "coordinates": [
+      53.5511,
+      9.9937
+    ]
+  },
+  {
+    "market": "ALEMANIA",
+    "city": "DÜSSELDORF",
+    "chain": "STRADIVARIUS",
+    "spaceCode": "17021",
+    "address": "Schadowstrasse 69",
+    "type": "Calle",
+    "status": "Firmado 29/10/2025",
+    "area": 1830.0,
+    "projectType": "Apertura",
+    "start": "2027-05-25",
+    "opening": null,
+    "coordinates": [
+      51.2277,
+      6.7735
+    ]
+  },
+  {
+    "market": "ALEMANIA",
+    "city": "MANNHEIM",
+    "chain": "STRADIVARIUS",
+    "spaceCode": "17064",
+    "address": "PLANKEN P7 16-18",
+    "type": "Calle",
+    "status": "Aprobado",
+    "area": 814.0,
+    "projectType": "Apertura",
+    "start": "2027-11-16",
+    "opening": "2028-02-17",
+    "coordinates": [
+      49.4875,
+      8.466
+    ]
+  },
+  {
+    "market": "ALEMANIA",
+    "city": "MÖNCHENGLADBACH",
+    "chain": "STRADIVARIUS",
+    "spaceCode": "",
+    "address": "MINTO",
+    "type": "Centro Comercial",
+    "status": "Negociación",
+    "area": 624.0,
+    "projectType": "Apertura",
+    "start": "2028-02-15",
+    "opening": "2028-05-04",
+    "coordinates": [
+      51.1805,
+      6.4428
+    ]
+  },
+  {
+    "market": "ALEMANIA",
+    "city": "SULZBACH",
+    "chain": "STRADIVARIUS",
+    "spaceCode": "17705",
+    "address": "MAIN-TAUNUS ZENTRUM (Abierto)",
+    "type": "Centro Comercial",
+    "status": "Aprobado",
+    "area": 1098.17,
+    "projectType": "Apertura",
+    "start": "2028-07-17",
+    "opening": "2028-10-19",
+    "coordinates": [
+      50.136,
+      8.527
+    ]
+  },
+  {
+    "market": "ALEMANIA",
+    "city": "FRANKFURT",
+    "chain": "ZARA",
+    "spaceCode": "3560",
+    "address": "BÖRSENSTRASSE 2-4",
+    "type": "Calle",
+    "status": "Aprobado",
+    "area": 4874.65,
+    "projectType": "Ampliación (s/c)",
+    "start": "2027-01-11",
+    "opening": "2027-05-14",
+    "coordinates": [
+      50.1109,
+      8.6821
+    ]
+  },
+  {
+    "market": "ALEMANIA",
+    "city": "HAMBURG",
+    "chain": "ZARA",
+    "spaceCode": "17587",
+    "address": "ALSTERTAL EINKAUFS-ZENTRUM",
+    "type": "Centro Comercial",
+    "status": "Aprobado",
+    "area": 3809.0,
+    "projectType": "Reubicación",
+    "start": "2027-11-16",
+    "opening": "2028-04-06",
+    "coordinates": [
+      53.5511,
+      9.9937
+    ]
+  },
+  {
+    "market": "ALEMANIA",
+    "city": "AUGSBURG",
+    "chain": "ZARA",
+    "spaceCode": "9261",
+    "address": "CITY GALERIE",
+    "type": "Centro Comercial",
+    "status": "Firmado 21/09/2026",
+    "area": 4005.42,
+    "projectType": "Ampliación (s/c)",
+    "start": "2027-05-18",
+    "opening": "2028-05-18",
+    "coordinates": [
+      48.3705,
+      10.8978
+    ]
+  },
+  {
+    "market": "ALEMANIA",
+    "city": "DÜSSELDORF",
+    "chain": "ZARA",
+    "spaceCode": "17211",
+    "address": "Berliner Allee 1",
+    "type": "Calle",
+    "status": "Firmado 08/12/2025",
+    "area": 5303.4,
+    "projectType": "Reubicación",
+    "start": "2028-06-13",
+    "opening": "2028-09-30",
+    "coordinates": [
+      51.2277,
+      6.7735
+    ]
+  },
+  {
+    "market": "ALEMANIA",
+    "city": "MÜNCHEN",
+    "chain": "ZARA",
+    "spaceCode": "1372",
+    "address": "NEUHAUSER STRAßE 33",
+    "type": "Calle",
+    "status": "Abierto",
+    "area": 4000.36,
+    "projectType": "Reforma",
+    "start": "2028-01-08",
+    "opening": null,
+    "coordinates": [
+      48.1351,
+      11.582
+    ]
+  },
+  {
+    "market": "ALEMANIA",
+    "city": "BERLIN",
+    "chain": "ZARA",
+    "spaceCode": "17212",
+    "address": "Tauentzienstrasse 19",
+    "type": "Calle",
+    "status": "Firmado 08/12/2025",
+    "area": 5420.9,
+    "projectType": "Reubicación",
+    "start": "2028-11-14",
+    "opening": null,
+    "coordinates": [
+      52.52,
+      13.405
+    ]
+  }
+]
